@@ -2388,21 +2388,6 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-10-10T18:23:00-03:00"
   },
   {
-    id: "mercadolivre-caixa-amplificada-mondial-300w-bivolt-cm-300-n",
-    name: "Caixa Amplificada Mondial 300W Bivolt CM-300-N",
-    category: "Eletrônicos",
-    store: "Mercado Livre",
-    price: 327.65,
-    oldPrice: 379.00,
-    image: "https://http2.mlstatic.com/D_NQ_NP_885359-MLA108544665414_032026-O.webp",
-    emoji: "🎧",
-    link: "https://meli.la/2zh7Pq2",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T09:05:00-03:00",
-    checkedAt: "2026-10-17T13:05:00-03:00"
-  },
-  {
     id: "mercadolivre-tenis-infantil-menino-casual-branco-super-macio-e-leve",
     name: "Tênis Infantil Menino Casual Branco Super Macio E Leve",
     category: "Tênis",
@@ -2415,7 +2400,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:06:00-03:00",
-    checkedAt: "2026-10-17T13:05:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "shopee-fone-de-ouvido-bluetooth-5-1-sem-fio-case-com-display-digital",
@@ -2437,7 +2422,7 @@ window.ACHOU_PRODUCTS = [
     name: "Fone de ouvido Tws Philips Tat1109bk/00 preto Ipx4",
     category: "Eletrônicos",
     store: "Mercado Livre",
-    price: 109.90,
+    price: 113.08,
     oldPrice: 199.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_638013-MLA99988533713_112025-O.webp",
     emoji: "🎧",
@@ -2445,14 +2430,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:10:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "mercadolivre-caixa-de-som-bluetooth-54-portatil-boombox-para-festa-bt108",
     name: "Caixa De Som Bluetooth 5.4 Portátil Boombox Para Festa Bass Tws Ipx7 Graves Potentes TF Aux BT108 Preto Profundo",
     category: "Eletrônicos",
     store: "Mercado Livre",
-    price: 174.00,
+    price: 118.29,
     oldPrice: 499.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_714738-MLA114476574029_072026-O.webp",
     emoji: "🎧",
@@ -2460,7 +2445,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:11:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "shopee-inova-fone-de-ouvido-esportivo-sem-fio-bluetooth-ipx5",
@@ -2512,7 +2497,7 @@ window.ACHOU_PRODUCTS = [
     name: "Brinquedo Educativo Mapa Brasil Grande Quebra Cabeça Estado",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 55.19,
+    price: 59.00,
     oldPrice: 66.94,
     image: "https://http2.mlstatic.com/D_NQ_NP_697476-MLB108563790473_032026-O-brinquedo-educativo-mapa-brasil-grande-quebra-cabeca-estado.webp",
     emoji: "🧸",
@@ -2520,7 +2505,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:30:00-03:00",
-    checkedAt: "2026-10-26T00:02:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "mercadolivre-camiseta-gola-polo-masculina-minimalista-tecido-texturizado",
@@ -2542,7 +2527,7 @@ window.ACHOU_PRODUCTS = [
     name: "Vestido Plus Size Longo Lastex Soltinho Alcinha Elegante",
     category: "Moda",
     store: "Mercado Livre",
-    price: 68.55,
+    price: 64.35,
     oldPrice: 139.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_937925-MLB107691906700_032026-O-vestido-plus-size-longo-lastex-soltinho-alcinha-elegante.webp",
     emoji: "👗",
@@ -2550,7 +2535,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:34:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "shopee-25-pecas-brinquedo-de-pistas-estacionamento-carro-acessorios-infantis",
@@ -2580,37 +2565,22 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:38:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "mercadolivre-vestidos-rodado-soltinho-bolso-confortavel-alcinha-lindo",
     name: "Vestidos Rodado Soltinho Bolso Confortável Alcinha Lindo",
     category: "Moda",
     store: "Mercado Livre",
-    price: 28.90,
-    oldPrice: 49.99,
+    price: 34.90,
+    oldPrice: 49.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_684546-MLB117196691573_092026-O-vestidos-rodado-soltinho-bolso-confortavel-alcinha-lindo.webp",
     emoji: "👗",
     link: "https://meli.la/2THgqUb",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:39:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
-  },
-  {
-    id: "mercadolivre-jaqueta-corta-vento-masculina-impermeavel-capuz-ziper-bolso",
-    name: "Jaqueta Corta Vento Masculina Impermeável Capuz Zíper Bolso",
-    category: "Moda",
-    store: "Mercado Livre",
-    price: 44.99,
-    oldPrice: 78.90,
-    image: "https://http2.mlstatic.com/D_NQ_NP_825221-MLB110113853156_042026-O-jaqueta-corta-vento-masculina-impermeavel-capuz-ziper-bolso.webp",
-    emoji: "👗",
-    link: "https://meli.la/2QyB3pm",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T14:40:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "shopee-brincadeira-educativa-labirinto-magnetico-com-bolinhas-foco-concentracao",
@@ -2632,7 +2602,7 @@ window.ACHOU_PRODUCTS = [
     name: "Calça Jeans Feminina Cós Alto Empina Bumbum Patria Brasil",
     category: "Moda",
     store: "Mercado Livre",
-    price: 74.90,
+    price: 72.90,
     oldPrice: 99.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_689727-MLB98147754490_112025-O-calca-jeans-feminina-cos-alto-empina-bumbum-patria-brasil.webp",
     emoji: "👗",
@@ -2640,7 +2610,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:42:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
     id: "mercadolivre-patinete-infantil-musical-3-rodas-kiddy-replay-kids-azul",
