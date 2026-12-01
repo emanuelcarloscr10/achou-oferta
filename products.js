@@ -2617,15 +2617,15 @@ window.ACHOU_PRODUCTS = [
     name: "Patinete Infantil Musical 3 Rodas Kiddy Replay Kids Azul",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 134.40,
-    oldPrice: 152.00,
+    price: 79.95,
+    oldPrice: 139.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_839501-MLU72461100800_102023-O.webp",
     emoji: "🧸",
     link: "https://meli.la/28ayS84",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:44:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "mercadolivre-kit-aerobico-em-casa-caneleira-2kg-colchonete-halter-2kg",
@@ -2640,7 +2640,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:41:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "shopee-medoosi-tapple-display-digital-jogo-tabuleiro-de-palavras-familia",
@@ -2662,7 +2662,7 @@ window.ACHOU_PRODUCTS = [
     name: "Jogo Cilada Estrela Original Tabuleiro Infantil",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 23.48,
+    price: 29.30,
     oldPrice: 44.99,
     image: "https://http2.mlstatic.com/D_NQ_NP_752826-MLA84843113093_052025-O.webp",
     emoji: "🧸",
@@ -2670,7 +2670,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:44:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "shopee-conjunto-fitness-feminino-short-com-bolso-e-top-duplo-zero-transparencia",
@@ -2700,14 +2700,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:46:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "mercadolivre-jogo-de-tabuleiro-lince-grow",
     name: "Jogo de Tabuleiro Lince Grow",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 40.18,
+    price: 46.93,
     oldPrice: 74.39,
     image: "https://http2.mlstatic.com/D_NQ_NP_707688-MLA99600600112_122025-O.webp",
     emoji: "🧸",
@@ -2715,7 +2715,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:47:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "shopee-jogo-de-tabuleiro-covei-toys-stop-3-0-vocabulario-raciocinio",
@@ -2737,7 +2737,7 @@ window.ACHOU_PRODUCTS = [
     name: "Roupa De Academia Conjunto Moda Fitness Feminino Calça E Top",
     category: "Fitness",
     store: "Mercado Livre",
-    price: 53.02,
+    price: 55.90,
     oldPrice: 99.80,
     image: "https://http2.mlstatic.com/D_NQ_NP_659484-MLB115958582228_092026-O-roupa-de-academia-conjunto-moda-fitness-feminino-calca-e-top.webp",
     emoji: "🏋️",
@@ -2745,7 +2745,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:49:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
     id: "shopee-conjunto-academia-corrida-feminino-calca-legging-zero-transparencia-cintura-alta",
