@@ -2763,36 +2763,6 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-10-19T15:48:00-03:00"
   },
   {
-    id: "mercadolivre-jogo-pula-pirata-brinquedos-estrela",
-    name: "Jogo Pula Pirata - Brinquedos Estrela",
-    category: "Brinquedos",
-    store: "Mercado Livre",
-    price: 62.85,
-    oldPrice: 109.99,
-    image: "https://http2.mlstatic.com/D_NQ_NP_957466-MLA99508511548_112025-O.webp",
-    emoji: "🧸",
-    link: "https://meli.la/193p4TT",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T21:52:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
-  },
-  {
-    id: "mercadolivre-kit-2-macaquinho-curto-fitness-poli-academia",
-    name: "Kit 2 Macaquinho Curto Fitness Poli Academia",
-    category: "Fitness",
-    store: "Mercado Livre",
-    price: 55.09,
-    oldPrice: 199.99,
-    image: "https://http2.mlstatic.com/D_NQ_NP_837065-MLB90029944053_082025-O-kit-2-macaquinho-curto-fitness-poli-academia.webp",
-    emoji: "🏋️",
-    link: "https://meli.la/1UxtfBa",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T21:53:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
-  },
-  {
     id: "shopee-conjunto-fitness-academia-feminino-bicolor-calca-legging-e-top-alca",
     name: "Conjunto Fitness Academia Feminino Bicolor Calça Legging e Top Alça Zero Transparência",
     category: "Fitness",
@@ -2820,7 +2790,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:55:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-02T14:12:00-03:00"
   },
   {
     id: "shopee-celular-infantil-telefone-interativo-musical-unicornio-ou-dinossauro",
