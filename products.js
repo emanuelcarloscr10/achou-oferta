@@ -2872,7 +2872,7 @@ window.ACHOU_PRODUCTS = [
     name: "Calça Jeans Masculina Original Elastano Lycra",
     category: "Moda",
     store: "Mercado Livre",
-    price: 42.74,
+    price: 46.45,
     oldPrice: 78.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_736480-MLB110617161021_042026-O-calca-jeans-masculina-original-elastano-lycra.webp",
     emoji: "👗",
@@ -2880,7 +2880,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:05:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-03T18:56:00-03:00"
   },
   {
     id: "shopee-kit-24-massinha-de-modelar-25-moldes-cortador",
@@ -2902,7 +2902,7 @@ window.ACHOU_PRODUCTS = [
     name: "Vestido Decote Transpassado Envelope Manga Curta Soltinho",
     category: "Moda",
     store: "Mercado Livre",
-    price: 72.20,
+    price: 74.00,
     oldPrice: 131.65,
     image: "https://http2.mlstatic.com/D_NQ_NP_803191-MLB107825667345_022026-O-vestido-decote-transpassado-envelope-manga-curta-soltinho.webp",
     emoji: "👗",
@@ -2910,7 +2910,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:07:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-03T18:56:00-03:00"
   },
   {
     id: "shopee-cavalo-upa-upa-borrachado-com-som-musical-selo-inmetro",
@@ -2932,7 +2932,7 @@ window.ACHOU_PRODUCTS = [
     name: "Calça Jeans Cargo Masculina Streetwear Preta Mescla 34 ao 44",
     category: "Moda",
     store: "Mercado Livre",
-    price: 63.00,
+    price: 54.39,
     oldPrice: 197.79,
     image: "https://http2.mlstatic.com/D_NQ_NP_628310-MLB95718655116_102025-O-calca-jeans-cargo-masculina-streetwear-preta-mescla-34-ao-44.webp",
     emoji: "👗",
@@ -2940,7 +2940,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:10:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-03T18:56:00-03:00"
   },
   {
     id: "mercadolivre-lego-speed-oracle-red-bull-racing-rb20-f1-77243",
