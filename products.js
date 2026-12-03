@@ -2512,7 +2512,7 @@ window.ACHOU_PRODUCTS = [
     name: "Camiseta Gola Polo Masculina Minimalista Tecido Texturizado",
     category: "Moda",
     store: "Mercado Livre",
-    price: 45.00,
+    price: 32.25,
     oldPrice: 78.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_750611-MLB111898120263_052026-O-camiseta-gola-polo-masculina-minimalista-tecido-texturizado.webp",
     emoji: "👗",
@@ -2520,7 +2520,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:31:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-03T14:25:00-03:00"
   },
   {
     id: "mercadolivre-vestido-plus-size-longo-lastex-soltinho-alcinha-elegante",
@@ -2827,7 +2827,7 @@ window.ACHOU_PRODUCTS = [
     name: "Jaqueta Feminina Couro Casaco Blusa Moda Outono Inverno",
     category: "Moda",
     store: "Mercado Livre",
-    price: 49.86,
+    price: 63.12,
     oldPrice: 78.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_679837-MLB95947514243_102025-O-jaqueta-feminina-couro-casaco-blusa-moda-outono-inverno.webp",
     emoji: "👗",
@@ -2835,14 +2835,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:02:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-03T14:25:00-03:00"
   },
   {
     id: "mercadolivre-boneca-barbie-loira-fashion-articulada-30cm-mattel",
     name: "Boneca Barbie Loira Fashion Articulada 30cm Mattel",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 34.99,
+    price: 37.99,
     oldPrice: 59.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_899112-MLB114653595451_072026-O-boneca-barbie-loira-fashion-articulada-30cm-mattel.webp",
     emoji: "🧸",
@@ -2850,7 +2850,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:03:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-03T14:25:00-03:00"
   },
   {
     id: "shopee-t-shirt-gola-alta-feminina-menegotti-100-algodao",
