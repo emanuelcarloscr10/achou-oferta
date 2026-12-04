@@ -2947,7 +2947,7 @@ window.ACHOU_PRODUCTS = [
     name: "LEGO Speed - Oracle Red Bull Racing RB20 F1 - 251 Peças - 77243",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 137.64,
+    price: 158.90,
     oldPrice: 249.99,
     image: "https://http2.mlstatic.com/D_NQ_NP_658714-MLA100005501511_122025-O.webp",
     emoji: "🧸",
@@ -2955,7 +2955,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:11:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-04T07:07:00-03:00"
   },
   {
     id: "mercadolivre-vestido-longo-feminino-de-manguinhas-multiuso-de-luxo",
