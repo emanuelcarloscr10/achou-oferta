@@ -2835,7 +2835,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:06:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-vestido-decote-transpassado-envelope-manga-curta-soltinho",
@@ -2865,7 +2865,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:09:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-calca-jeans-cargo-masculina-streetwear-preta-mescla",
@@ -2947,7 +2947,7 @@ window.ACHOU_PRODUCTS = [
     name: "Mercadinho Feirinha Comidinhas Kit Brinquedo Infantil Cozinha Legumes Frutinhas Interativo",
     category: "Brinquedos",
     store: "Shopee",
-    price: 22.90,
+    price: 25.89,
     oldPrice: 35.90,
     image: "https://down-br.img.susercontent.com/file/br-11134207-820lf-mqowv8ql19moe8",
     emoji: "🧸",
@@ -2955,14 +2955,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:01:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-calca-legging-canelada-feminina-academia-sem-costura",
     name: "Calça Legging Canelada Feminina Academia Sem Costura Fitness",
     category: "Fitness",
     store: "Mercado Livre",
-    price: 54.00,
+    price: 50.15,
     oldPrice: 89.99,
     image: "https://http2.mlstatic.com/D_NQ_NP_718432-MLB115547451704_082026-O-calca-legging-canelada-feminina-academia-sem-costura-fitness.webp",
     emoji: "🏋️",
@@ -2970,44 +2970,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:04:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
-  },
-  {
-    id: "shopee-lanca-bolhas-de-sabao-infantil-automatica-com-luz",
-    name: "Lança Bolhas de Sabão Infantil Automática Arminha com Luz Brinquedo Divertido para Crianças",
-    category: "Brinquedos",
-    store: "Shopee",
-    price: 26.00,
-    oldPrice: 57.90,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-mcrwrf7tncap08",
-    emoji: "🧸",
-    link: "https://s.shopee.com.br/2LYYxBi7yl",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-24T14:05:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
-  },
-  {
-    id: "shopee-conjunto-fitness-feminino-sem-costura-premium-top-shortinho",
-    name: "Conjunto Fitness Feminino Sem Costura Premium - Top + Shortinho Cintura Alta",
-    category: "Fitness",
-    store: "Shopee",
-    price: 32.90,
-    oldPrice: 100.00,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820m3-mr3yogwzn5s6dc",
-    emoji: "🏋️",
-    link: "https://s.shopee.com.br/2Vrz9UhUdm",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-24T14:07:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-kit-2-calcas-legging-feminina-grossa-cintura-alta-com-bolso",
     name: "Kit 2 Calças Legging Feminina Grossa Cintura Alta Com Bolso",
     category: "Fitness",
     store: "Mercado Livre",
-    price: 60.63,
+    price: 64.31,
     oldPrice: 119.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_929326-MLB115900966027_082026-O-kit-2-calcas-legging-feminina-grossa-cintura-alta-com-bolso.webp",
     emoji: "🏋️",
@@ -3015,7 +2985,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:08:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-calcas-legging-feminina-academia-fitness-modelador-yoga",
@@ -3037,7 +3007,7 @@ window.ACHOU_PRODUCTS = [
     name: "Calça Legging Fitness Manalinda Feminina Academia Alta Longa",
     category: "Fitness",
     store: "Mercado Livre",
-    price: 73.00,
+    price: 59.00,
     oldPrice: 174.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_638609-MLB102182765629_122025-O-calca-legging-fitness-manalinda-feminina-academia-alta-longa.webp",
     emoji: "🏋️",
@@ -3045,7 +3015,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:12:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-calca-legging-leg-flare-zero-transparencia-grossa",
@@ -3060,7 +3030,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:13:00-03:00",
-    checkedAt: "2026-10-22T15:46:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "shopee-microfone-infantil-karaoke-bluetooth-ws-858",
@@ -3075,37 +3045,22 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T17:50:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
-  },
-  {
-    id: "mercadolivre-jogo-da-velha-eletronico-digital-portatil-infantil",
-    name: "Brinquedo Jogo da Velha Eletrônico Digital Portátil Infantil",
-    category: "Brinquedos",
-    store: "Mercado Livre",
-    price: 37.07,
-    oldPrice: 52.96,
-    image: "https://http2.mlstatic.com/D_NQ_NP_733010-MLB98815310074_112025-O-brinquedo-jogo-da-velha-eletrnico-digital-portatil-infantil.webp",
-    emoji: "🧸",
-    link: "https://meli.la/1Z4UYPc",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-27T17:52:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "shopee-medoosi-tetris-quebra-cabeca-madeira-infantil",
     name: "MEDOOSI Tetris Quebra-Cabeça de Madeira Colorido - Jogo Educativo Infantil (modelo Tetris)",
     category: "Brinquedos",
     store: "Shopee",
-    price: 16.90,
-    oldPrice: 35.00,
+    price: 24.90,
+    oldPrice: 50.00,
     image: "https://down-br.img.susercontent.com/file/cn-11134207-7ras8-manzost527glf5",
     emoji: "🧸",
     link: "https://s.shopee.com.br/7AdtQS2AU3",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T17:53:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-smart-tv-lg-32-led-thinq-ai-webos-32lr600",
@@ -3127,7 +3082,7 @@ window.ACHOU_PRODUCTS = [
     name: "Caminhão Cargo de Controle Remoto Recarregável com Luz - Preto",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 82.00,
+    price: 68.08,
     oldPrice: 136.80,
     image: "https://http2.mlstatic.com/D_NQ_NP_827796-MLB114123956457_072026-O-caminhao-cargo-controle-remoto-recarregavel-com-luz-preto.webp",
     emoji: "🧸",
@@ -3135,14 +3090,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T17:57:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "shopee-luva-lanca-teia-homem-aranha-com-cordinha",
     name: "Luva Lança Teia Homem-Aranha com Cordinha - Brinquedo Infantil",
     category: "Brinquedos",
     store: "Shopee",
-    price: 22.78,
+    price: 26.99,
     oldPrice: 35.99,
     image: "https://down-br.img.susercontent.com/file/br-11134207-820lc-mrk6qh7qnbid7f",
     emoji: "🧸",
@@ -3150,14 +3105,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T17:59:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-bonecos-articulados-athos-cadres-25cm-chaveiros",
     name: "Bonecos Articulados Athos + Cadres 25cm + Chaveiros Craft",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 127.00,
+    price: 131.01,
     oldPrice: 149.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_716835-MLB118247663753_092026-O-bonecos-articulado-athos--cadres-25cm--chaveiros-craft.webp",
     emoji: "🧸",
@@ -3165,14 +3120,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T18:00:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-smart-tv-tcl-55-qled-4k-p7l-google-tv-120hz",
     name: "Smart TV TCL 55\" QLED 4K P7L Google TV HDR10+ 120Hz VRR 55P7L",
     category: "TVs",
     store: "Mercado Livre",
-    price: 2753.00,
+    price: 2889.00,
     oldPrice: 4699.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_720285-MLA115957186523_082026-O.webp",
     emoji: "📺",
@@ -3180,22 +3135,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T18:01:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
-  },
-  {
-    id: "shopee-smart-tv-aoc-32-led-hd-roku-32s5155",
-    name: "Smart TV AOC 32\" LED HD Roku 32S5155/78G Wi-Fi HDMI Dolby Audio",
-    category: "TVs",
-    store: "Shopee",
-    price: 999.99,
-    oldPrice: 2167.99,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820le-mmke20ryjfnof5",
-    emoji: "📺",
-    link: "https://s.shopee.com.br/6q131q3R9x",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-27T18:02:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-10T19:50:00-03:00"
   },
   {
     id: "mercadolivre-hot-wheels-premium-cartela-5-carrinhos-mattel",
