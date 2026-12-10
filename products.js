@@ -861,7 +861,7 @@ window.ACHOU_PRODUCTS = [
     name: "Carrinho Organizador Móvel Fácil Montar 4 Andares Multiuso com Rodinhas",
     category: "Casa e eletrodomésticos",
     store: "Shopee",
-    price: 39.99,
+    price: 34.99,
     oldPrice: 99.99,
     image: "https://down-br.img.susercontent.com/file/br-11110105-7r98o-luupailf2haw03",
     emoji: "🧺",
@@ -869,7 +869,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-18T15:06:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-tenis-newbalance-freshfoam-1080-v14",
@@ -2085,7 +2085,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-19T15:27:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-oculos-de-sol-retangular-ibiza-moderno-elegante-acetato-uv40",
@@ -2377,7 +2377,7 @@ window.ACHOU_PRODUCTS = [
     name: "Blocos de Montar Coloridos Infantil 48 Peças Maletinha Infantil Brinquedo Educativo Didático",
     category: "Brinquedos",
     store: "Shopee",
-    price: 46.90,
+    price: 47.90,
     oldPrice: 64.23,
     image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-lt8g7cqag9oc42",
     emoji: "🧸",
@@ -2385,7 +2385,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:04:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-tenis-infantil-menino-casual-branco-super-macio-e-leve",
@@ -2407,15 +2407,15 @@ window.ACHOU_PRODUCTS = [
     name: "Fone de Ouvido Bluetooth 5.1 Sem Fio Case Com Display Digital Android e IOS",
     category: "Eletrônicos",
     store: "Shopee",
-    price: 38.49,
-    oldPrice: 69.99,
+    price: 39.95,
+    oldPrice: 70.09,
     image: "https://down-br.img.susercontent.com/file/br-11134207-820mf-mpr942r7o5c29d",
     emoji: "🎧",
     link: "https://s.shopee.com.br/AUuF0rMxnr",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:09:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-fone-de-ouvido-tws-philips-tat1109bk00-preto-ipx4",
@@ -2448,21 +2448,6 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
-    id: "shopee-inova-fone-de-ouvido-esportivo-sem-fio-bluetooth-ipx5",
-    name: "INOVA Fone de Ouvido Esportivo Sem Fio Bluetooth Com Microfone IPX5 À Prova D'Água Gancho Alta Fidelidade Estéreo",
-    category: "Eletrônicos",
-    store: "Shopee",
-    price: 61.99,
-    oldPrice: 159.00,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820lk-mm8e1uokutc69b",
-    emoji: "🎧",
-    link: "https://s.shopee.com.br/1AcVZ0w6q",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T09:12:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
-  },
-  {
     id: "shopee-tapete-de-agua-magico-brinquedo-educativo-para-criatividade",
     name: "Tapete de Água Mágico Brinquedo Educativo para Criatividade Reutilizável com Canetas Presente",
     category: "Brinquedos",
@@ -2475,7 +2460,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:13:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "shopee-jogo-quebra-gelo-pinguim-numa-fria-blocos-brinquedo-art-brink",
@@ -2490,7 +2475,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T09:14:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-brinquedo-educativo-mapa-brasil-grande-quebra-cabeca-estado",
@@ -2538,21 +2523,6 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-12-01T13:59:23-03:00"
   },
   {
-    id: "shopee-25-pecas-brinquedo-de-pistas-estacionamento-carro-acessorios-infantis",
-    name: "25 Peças Brinquedo de Pistas Estacionamento - Carro + Acessórios Infantis",
-    category: "Brinquedos",
-    store: "Shopee",
-    price: 36.90,
-    oldPrice: 100.00,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mgyhjucdx1qdad",
-    emoji: "🧸",
-    link: "https://s.shopee.com.br/W6tGyiRly",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T14:37:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
-  },
-  {
     id: "mercadolivre-boneca-amy-brinquedo-day-luna-bebe-realista-acessorio-reborn",
     name: "Boneca Amy Brinquedo Day Luna Bebê Realista Acessório Reborn",
     category: "Brinquedos",
@@ -2587,7 +2557,7 @@ window.ACHOU_PRODUCTS = [
     name: "Brincadeira Educativa: Labirinto Magnético com Bolinhas - Foco e Concentração (3-6 Anos)",
     category: "Brinquedos",
     store: "Shopee",
-    price: 32.00,
+    price: 46.00,
     oldPrice: 88.00,
     image: "https://down-br.img.susercontent.com/file/br-11134207-820l7-mlb3s4uhf8xw14",
     emoji: "🧸",
@@ -2595,7 +2565,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T14:41:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-calca-jeans-feminina-cos-alto-empina-bumbum-patria-brasil",
@@ -2647,7 +2617,7 @@ window.ACHOU_PRODUCTS = [
     name: "MEDOOSI Tapple com Display Digital - Jogo de Tabuleiro de Palavras Rápido e Interativo para Família",
     category: "Brinquedos",
     store: "Shopee",
-    price: 59.00,
+    price: 66.90,
     oldPrice: 100.00,
     image: "https://down-br.img.susercontent.com/file/br-11134207-820ma-mr8hdiszrnr80d",
     emoji: "🧸",
@@ -2655,7 +2625,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:42:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-jogo-cilada-estrela-original-tabuleiro-infantil",
@@ -2677,7 +2647,7 @@ window.ACHOU_PRODUCTS = [
     name: "Conjunto Fitness Feminino Short com Bolso e Top Duplo Academia Treino Zero Transparência",
     category: "Fitness",
     store: "Shopee",
-    price: 45.48,
+    price: 49.61,
     oldPrice: 68.90,
     image: "https://down-br.img.susercontent.com/file/br-11134207-81z1k-mibp3zgjw4xte1",
     emoji: "🏋️",
@@ -2685,7 +2655,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:45:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-conjunto-feminino-academia-top-short-duplo-cintura-alta",
@@ -2748,21 +2718,6 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-12-01T19:06:00-03:00"
   },
   {
-    id: "shopee-conjunto-academia-corrida-feminino-calca-legging-zero-transparencia-cintura-alta",
-    name: "Conjunto de Academia/Corrida Feminino Fitness Calça Legging Zero Transparência Cintura Alta",
-    category: "Fitness",
-    store: "Shopee",
-    price: 53.99,
-    oldPrice: 100.00,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820ls-mqaky2uds35sf4",
-    emoji: "🏋️",
-    link: "https://s.shopee.com.br/7fa3t5ckNI",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-23T21:51:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
-  },
-  {
     id: "shopee-conjunto-fitness-academia-feminino-bicolor-calca-legging-e-top-alca",
     name: "Conjunto Fitness Academia Feminino Bicolor Calça Legging e Top Alça Zero Transparência",
     category: "Fitness",
@@ -2775,7 +2730,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-23T21:54:00-03:00",
-    checkedAt: "2026-10-19T15:48:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-jogo-de-tabuleiro-imagem-e-acao-1-grow-1708",
@@ -2805,22 +2760,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:00:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
-  },
-  {
-    id: "shopee-blusa-tule-feminina-manga-longa-segunda-pele-varias-cores",
-    name: "Blusa Tule Feminina Manga Longa Transparente Segunda Pele Elegante Várias Cores",
-    category: "Moda",
-    store: "Shopee",
-    price: 27.99,
-    oldPrice: 49.98,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820lr-moyl2s60gqva72",
-    emoji: "👗",
-    link: "https://s.shopee.com.br/5fp0FHwvGa",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-24T09:01:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-jaqueta-feminina-couro-casaco-blusa-moda-outono-inverno",
@@ -2865,7 +2805,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:04:00-03:00",
-    checkedAt: "2026-10-15T16:15:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-calca-jeans-masculina-original-elastano-lycra",
@@ -2962,7 +2902,7 @@ window.ACHOU_PRODUCTS = [
     name: "Vestido Longo Feminino De Manguinhas Multiuso De Luxo",
     category: "Moda",
     store: "Mercado Livre",
-    price: 59.90,
+    price: 57.90,
     oldPrice: 95.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_664032-MLB114314822358_082026-O-vestido-longo-feminino-de-manguinhas-multiuso-de-luxo.webp",
     emoji: "👗",
@@ -2970,14 +2910,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:13:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-lego-classic-maleta-da-criatividade-10713",
     name: "LEGO Classic Maleta da Criatividade 10713 - Brinquedo Criativo para Montar",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 94.90,
+    price: 127.99,
     oldPrice: 199.99,
     image: "https://http2.mlstatic.com/D_NQ_NP_678645-MLA99447823800_112025-O.webp",
     emoji: "🧸",
@@ -2985,14 +2925,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T09:14:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "mercadolivre-kit-mesa-didatica-brinquedo-educativo-1-ano-atividades",
     name: "Kit Mesa Didática Brinquedo Educativo 1 Ano Atividades",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 116.39,
+    price: 106.79,
     oldPrice: 188.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_625963-MLB115937584986_092026-O-kit-mesa-didatica-brinquedo-educativo-1-ano-atividades.webp",
     emoji: "🧸",
@@ -3000,7 +2940,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-24T14:00:00-03:00",
-    checkedAt: "2026-10-10T18:23:00-03:00"
+    checkedAt: "2026-12-10T14:08:00-03:00"
   },
   {
     id: "shopee-mercadinho-feirinha-comidinhas-kit-brinquedo-infantil",
