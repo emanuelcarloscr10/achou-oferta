@@ -3367,7 +3367,7 @@ window.ACHOU_PRODUCTS = [
     name: "Jogo de Chave Boca e Estrela Combinada 12 Peças 6-22mm Cromada Profissional The Black Tools TKCH12",
     category: "Ferramentas",
     store: "Mercado Livre",
-    price: 55.00,
+    price: 58,
     oldPrice: 109.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_610242-MLA107057310600_022026-O.webp",
     emoji: "🔧",
@@ -3375,14 +3375,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:27:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-jogo-ferramentas-chave-catraca-bcs022-the-black-tools",
     name: "Jogo Kit de Ferramentas Manuais Chave Catraca 1/2 8 a 32mm BCS022 The Black Tools",
     category: "Ferramentas",
     store: "Mercado Livre",
-    price: 151.99,
+    price: 132.9,
     oldPrice: 279.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_680576-MLA113460946830_072026-O.webp",
     emoji: "🔧",
@@ -3390,29 +3390,29 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:28:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-esmerilhadeira-bosch-gws-700-220v",
     name: "Esmerilhadeira Bosch 4,5\" 220V 710W GWS 700",
     category: "Ferramentas",
     store: "Mercado Livre",
-    price: 251.91,
-    oldPrice: 391.99,
+    price: 249.6,
+    oldPrice: 413.5,
     image: "https://http2.mlstatic.com/D_NQ_NP_670719-MLA99986706915_112025-O.webp",
     emoji: "🔧",
     link: "https://meli.la/2xNUC5E",
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:29:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-chave-de-impacto-bateria-21v-the-black-tools",
     name: "Chave de Impacto a Bateria 21V 1/2\" 2400 RPM Bivolt com Acessórios e Maleta The Black Tools",
     category: "Ferramentas",
     store: "Mercado Livre",
-    price: 266.60,
+    price: 237.4,
     oldPrice: 513.39,
     image: "https://http2.mlstatic.com/D_NQ_NP_652182-MLA113971474078_072026-O.webp",
     emoji: "🔧",
@@ -3420,7 +3420,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:30:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-kit-hama-beads-24-cores-14000-pecas",
@@ -3435,14 +3435,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:31:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-pista-carrinhos-bombeiros-vermelho",
     name: "Pista de Carrinhos Bombeiros Brinquedo Infantil Corrida Vermelho",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 69.90,
+    price: 59.9,
     oldPrice: 139.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_618953-MLA117213276940_102026-O.webp",
     emoji: "🧸",
@@ -3450,7 +3450,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:32:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-dinossauro-rex-controle-remoto-fumaca-kizumba",
@@ -3465,14 +3465,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:33:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-boneco-homem-aranha-universe-20-frases-50cm",
     name: "Boneco Articulado Homem-Aranha Universe 20 Frases 50cm Marvel",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 229.90,
+    price: 203.69,
     oldPrice: 329.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_603214-MLA113027384258_072026-O.webp",
     emoji: "🧸",
@@ -3480,7 +3480,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-10-10T18:34:00-03:00",
-    checkedAt: "2026-10-20T07:00:00-03:00"
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "shopee-bolsa-sacola-grande-necessaire-willibags",
@@ -5586,84 +5586,45 @@ window.ACHOU_PRODUCTS = [
     name: "Extratora de Sujeira Portátil WAP Spot Cleaner W3 1450W com Bico de Autolimpeza",
     category: "Casa e eletrodomésticos",
     store: "Mercado Livre",
-    price: 459.99,
-    oldPrice: 999,
+    price: 499.9,
+    oldPrice: 948.57,
     image: "https://http2.mlstatic.com/D_NQ_NP_945436-MLA100025553119_122025-O.webp",
     emoji: "🏠",
     link: "https://meli.la/333mbz4",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-27T16:41:00-03:00"
-  },
-  {
-    id: "shopee-edredom-casal-queen-dupla-face",
-    name: "Edredom Casal Queen Dupla Face Quentinho",
-    category: "Enxoval",
-    store: "Shopee",
-    price: 69.9,
-    oldPrice: 189.9,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m0k4mctkykqpc9",
-    emoji: "🛏️",
-    link: "https://s.shopee.com.br/7VHVZRl4Vm",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-27T16:42:00-03:00"
+    createdAt: "2026-10-27T16:41:00-03:00",
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-mlb15578941",
     name: "Liquidificador Philco 1200W 3L 12 Velocidades Preto PH900",
     category: "Casa e eletrodomésticos",
     store: "Mercado Livre",
-    price: 104,
-    oldPrice: 265,
+    price: 193.41,
+    oldPrice: 214.9,
     image: "https://http2.mlstatic.com/D_NQ_NP_766837-MLA98259429221_112025-O.webp",
     emoji: "🏠",
     link: "https://meli.la/1Fy25e6",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-27T16:43:00-03:00"
+    createdAt: "2026-10-27T16:43:00-03:00",
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-mlb22663071",
     name: "Panela de Pressão Brinox Pressure 4,2L Ø20 x 14,5cm Vanilla Baunilha",
     category: "Casa e eletrodomésticos",
     store: "Mercado Livre",
-    price: 168.3,
-    oldPrice: 477.69,
+    price: 179,
+    oldPrice: 279.99,
     image: "https://http2.mlstatic.com/D_NQ_NP_917659-MLA112161611883_052026-O.webp",
     emoji: "🏠",
     link: "https://meli.la/2QBt3Ms",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-27T16:44:00-03:00"
-  },
-  {
-    id: "mercadolivre-mlb25397325",
-    name: "Smartwatch Samsung Galaxy Watch6 BT 40mm Tela Super AMOLED de 1.31\" Creme",
-    category: "Smartwatch",
-    store: "Mercado Livre",
-    price: 1366,
-    oldPrice: 1999,
-    image: "https://http2.mlstatic.com/D_NQ_NP_776120-MLA99990616867_112025-O.webp",
-    emoji: "⌚",
-    link: "https://meli.la/1fad5ev",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-27T19:33:00-03:00"
-  },
-  {
-    id: "mercadolivre-mlb55034955",
-    name: "Samsung Galaxy A07 128gb 4gb Ram Preto",
-    category: "Celulares",
-    store: "Mercado Livre",
-    price: 741.6,
-    oldPrice: 1049,
-    image: "https://http2.mlstatic.com/D_NQ_NP_678247-MLA99491753898_112025-O.webp",
-    emoji: "📱",
-    link: "https://meli.la/1jz514K",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-27T19:34:00-03:00"
+    createdAt: "2026-10-27T16:44:00-03:00",
+    checkedAt: "2026-12-11T18:57:00-03:00"
   },
   {
     id: "mercadolivre-mlb68895604",
