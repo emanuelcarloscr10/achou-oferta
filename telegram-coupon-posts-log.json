@@ -237,5 +237,13 @@
       "validUntil": "2026-12-23",
       "publishedAt": "2026-11-26T11:45:00-03:00",
       "note": "Cupom generico (35% OFF, compra min. R$1, desconto max. R$500, valido ate 23.12, enquanto durarem os estoques, em produtos elegiveis), postado no canal Afiliados e Criadores Mercado Livre Brasil em 26/11 10:15. Link bit.ly/4APacjA resolvido via curl para lista.mercadolivre.com.br/_Container_aff-list-7; publicado com esse link oficial sem parametros de rastreio. Confirmado no canal Achou Oferta - Promocoes pela lista de chats sincronizada apos reload (Telegram Web A, ultima mensagem 11:45 \"CUPOM ATIVO Cupons gerais 35% OFF (desconto max. ...\"); a bolha completa nao pode ser relida porque a sessao do Telegram Web foi deslogada logo em seguida."
+  },
+  {
+    "code": "MELIGARANTE35",
+    "store": "Mercado Livre",
+    "category": "Cupons gerais",
+    "type": "coupon",
+    "publishedAt": "2026-12-11T15:43:00-03:00",
+    "note": "Cupom generico 35% OFF (min R$1, max R$500, valido ate 02.01, enquanto durarem os estoques, em produtos elegiveis), postado no canal Afiliados e Criadores Mercado Livre Brasil em 11/12 11:02. Link bit.ly/4CLnLT0 resolvido via curl para lista.mercadolivre.com.br/_Container_aff-list-75; publicado com esse link oficial sem parametros de rastreio. Confirmado no canal Achou Oferta - Promocoes (Telegram Web A, message-62752 as 15:43; lista de chats apos reload)."
   }
 ]
