@@ -3142,7 +3142,7 @@ window.ACHOU_PRODUCTS = [
     name: "Hot Wheels Premium Cartela com 5 Carrinhos Mattel - Original",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 127.26,
+    price: 117.02,
     oldPrice: 146.28,
     image: "https://http2.mlstatic.com/D_NQ_NP_811759-MLB115958502418_092026-O-hot-wheels-premium-cartela-c-5-carrinhos-mattel--original.webp",
     emoji: "🧸",
@@ -3150,44 +3150,44 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T18:03:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-smart-tv-tcl-55-qd-mini-led-4k-a400m-144hz",
     name: "Smart TV TCL 55\" QD-Mini LED 4K A400M Google TV HDR10+ 144Hz VRR",
     category: "TVs",
     store: "Mercado Livre",
-    price: 3257.79,
-    oldPrice: 4299.00,
+    price: 3248.05,
+    oldPrice: 3899.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_808743-MLA115887588061_082026-O.webp",
     emoji: "📺",
     link: "https://meli.la/1LhVLfw",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-27T18:04:00-03:00",
-    checkedAt: "2026-10-19T19:07:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-kit-7-carrinhos-metal-carros-3-relampago-mcqueen",
     name: "Kit 7 Carrinhos de Metal Carros 3 O Filme - Relâmpago McQueen",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 94.23,
-    oldPrice: 120.00,
+    price: 69.98,
+    oldPrice: 97.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_628766-MLB103845713628_012026-O-kit-7-carrinhos-metal-carros-3-o-filme--relampago-mcqueen.webp",
     emoji: "🧸",
     link: "https://meli.la/2RyCYZz",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T12:11:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "shopee-kit-avatar-voador-de-led-com-estilingue-foguete-helicoptero",
     name: "Kit Avatar Voador de LED com Estilingue Foguete Helicóptero (6, 10, 20 ou 30 unidades)",
     category: "Brinquedos",
     store: "Shopee",
-    price: 16.90,
+    price: 15.90,
     oldPrice: 31.90,
     image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m7i0vgluckek32",
     emoji: "🧸",
@@ -3195,14 +3195,14 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T12:12:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-smartphone-do-idoso-samsung-galaxy-128gb-icones-grandes",
     name: "Smartphone do Idoso Samsung Galaxy 128GB Ícones Grandes",
     category: "Celulares",
     store: "Mercado Livre",
-    price: 1066.90,
+    price: 1115.23,
     oldPrice: 1379.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_753324-MLB100106033256_122025-O-smartphone-do-idoso-samsung-galaxy-128gb-icones-grandes.webp",
     emoji: "📱",
@@ -3210,7 +3210,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T12:13:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "shopee-lancador-de-aviao-com-luz-planador-espuma-catapulta",
@@ -3225,7 +3225,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T12:15:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-hot-wheels-monster-trucks-1-24-bone-shaker-mattel",
@@ -3243,26 +3243,11 @@ window.ACHOU_PRODUCTS = [
     checkedAt: "2026-10-20T19:06:00-03:00"
   },
   {
-    id: "shopee-bola-magica-voadora-led-transforma-disco-voador",
-    name: "Bola Mágica Voadora Maluca Tamanho Grande com LED - Vira Disco Voador",
-    category: "Brinquedos",
-    store: "Shopee",
-    price: 28.99,
-    oldPrice: 36.99,
-    image: "https://down-br.img.susercontent.com/file/br-11134201-820m1-mqxqcfm6wlqf80",
-    emoji: "🧸",
-    link: "https://s.shopee.com.br/2Vs540kTEo",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-28T12:22:00-03:00",
-    checkedAt: "2026-10-20T19:06:00-03:00"
-  },
-  {
     id: "mercadolivre-quadriciclo-pedal-eletrico-6v-som-farol-led-rosa",
     name: "Quadriciclo com Pedal Elétrico 6V com Som e Farol LED Rosa",
     category: "Brinquedos",
     store: "Mercado Livre",
-    price: 529.90,
+    price: 463.96,
     oldPrice: 669.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_788885-MLA96080187328_102025-O.webp",
     emoji: "🧸",
@@ -3270,44 +3255,29 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T12:23:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
-  },
-  {
-    id: "mercadolivre-xiaomi-poco-x7-pro-5g-12gb-512gb-global-nfc",
-    name: "Xiaomi Poco X7 Pro 5G 12GB RAM 512GB Versão Global NFC Dual Sim",
-    category: "Celulares",
-    store: "Mercado Livre",
-    price: 2563.17,
-    oldPrice: 4050.00,
-    image: "https://http2.mlstatic.com/D_NQ_NP_609948-MLB94023338082_102025-O-xiaomi-poco-x7-pro-5g-12gb-ram-512gb-global-nfc-dual-sim.webp",
-    emoji: "📱",
-    link: "https://meli.la/2wTgLKJ",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-28T12:24:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-dark-souls-remastered-ps4",
     name: "Jogo Dark Souls: Remastered Standard Edition PS4 Mídia Física",
     category: "Games",
     store: "Mercado Livre",
-    price: 116.36,
-    oldPrice: 151.86,
+    price: 129.97,
+    oldPrice: 202.49,
     image: "https://http2.mlstatic.com/D_NQ_NP_639585-MLA96086375933_102025-O.webp",
     emoji: "🎮",
     link: "https://meli.la/23FMYsZ",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:20:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-f1-22-standard-edition-ps4",
     name: "Jogo F1 22 Standard Edition PS4 Mídia Física Novo Lacrado",
     category: "Games",
     store: "Mercado Livre",
-    price: 183.34,
+    price: 188.66,
     oldPrice: 269.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_727507-MLA50446386237_062022-O-jogo-f1-22-standard-edition-ps4-fisico-novo-lacrado-original.webp",
     emoji: "🎮",
@@ -3315,59 +3285,44 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:21:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-ghost-of-tsushima-directors-cut-ps5",
     name: "Jogo Ghost Of Tsushima Director's Cut PS5 Mídia Física Sony",
     category: "Games",
     store: "Mercado Livre",
-    price: 198.00,
-    oldPrice: 250.00,
+    price: 183.00,
+    oldPrice: 219.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_735918-MLA99419833500_112025-O.webp",
     emoji: "🎮",
     link: "https://meli.la/2b2DaNT",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:25:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-gta-5-ps5-midia-fisica",
     name: "Jogo GTA 5 PS5 - Grand Theft Auto V Mídia Física",
     category: "Games",
     store: "Mercado Livre",
-    price: 139.18,
-    oldPrice: 197.43,
+    price: 156.92,
+    oldPrice: 209.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_813771-MLA109219355845_032026-O.webp",
     emoji: "🎮",
     link: "https://meli.la/1uknoL9",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:26:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
-  },
-  {
-    id: "mercadolivre-death-stranding-2-on-the-beach-ps5",
-    name: "Jogo Death Stranding 2: On The Beach Edição Padrão PS5 Sony",
-    category: "Games",
-    store: "Mercado Livre",
-    price: 246.05,
-    oldPrice: 459.00,
-    image: "https://http2.mlstatic.com/D_NQ_NP_950839-MLA99450011594_112025-O.webp",
-    emoji: "🎮",
-    link: "https://meli.la/1Jjcsc3",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-09-28T14:27:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-god-of-war-ragnarok-ps5-midia-fisica",
     name: "Jogo God Of War Ragnarök Edição Física PlayStation 5",
     category: "Games",
     store: "Mercado Livre",
-    price: 256.76,
+    price: 286.84,
     oldPrice: 318.72,
     image: "https://http2.mlstatic.com/D_NQ_NP_917428-MLB116329856278_092026-O-jogo-god-of-war-ragnarok-edicao-fisica-playstation-5-ps5.webp",
     emoji: "🎮",
@@ -3375,7 +3330,7 @@ window.ACHOU_PRODUCTS = [
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:28:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-spider-man-miles-morales-ps5",
@@ -3383,14 +3338,14 @@ window.ACHOU_PRODUCTS = [
     category: "Games",
     store: "Mercado Livre",
     price: 126.00,
-    oldPrice: 147.00,
+    oldPrice: 149.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_613784-MLA99515800290_112025-O.webp",
     emoji: "🎮",
     link: "https://meli.la/2DbBkWj",
     featured: false,
     isDemo: false,
     createdAt: "2026-09-28T14:29:00-03:00",
-    checkedAt: "2026-10-21T14:24:00-03:00"
+    checkedAt: "2026-12-11T13:17:00-03:00"
   },
   {
     id: "mercadolivre-serra-circular-the-black-tools-btc1000-185mm",
