@@ -4304,103 +4304,88 @@
     "createdAt": "2026-10-27T16:44:00-03:00"
   },
   {
-    "id": "mercadolivre-mlb68895604",
-    "name": "Relógio inteligente Amazfit T-rex 3 Gps de titânio amolado preto",
-    "category": "Smartwatch",
-    "store": "Mercado Livre",
-    "price": 1199,
-    "oldPrice": 1399,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_809270-MLA110159071416_042026-O.webp",
-    "link": "https://meli.la/1y5n48b",
-    "createdAt": "2026-10-27T19:35:00-03:00"
-  },
-  {
     "id": "mercadolivre-mlb75730256",
     "name": "Samsung Galaxy Watch9 Smartwatch 44mm Bt, Galaxy Ai - Preto",
     "category": "Smartwatch",
     "store": "Mercado Livre",
-    "price": 2179,
-    "oldPrice": 3199,
+    "price": 1448.77,
+    "oldPrice": 2987.16,
     "image": "https://http2.mlstatic.com/D_NQ_NP_783863-MLA115662683113_082026-O.webp",
     "link": "https://meli.la/2nGybNV",
-    "createdAt": "2026-10-27T19:36:00-03:00"
+    "createdAt": "2026-10-27T19:36:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb67444410",
     "name": "Smartphone Motorola Edge 70 Fusion 5G 256GB 8GB RAM + 16GB RAM Boost, Câmera 50MP Sony Lytia 710, Tela 1.5K Extreme AMOLED - Grafite",
     "category": "Celulares",
     "store": "Mercado Livre",
-    "price": 2159.1,
-    "oldPrice": 3799,
+    "price": 2069.10,
+    "oldPrice": 3799.00,
     "image": "https://http2.mlstatic.com/D_NQ_NP_675745-MLA111332756891_052026-O.webp",
     "link": "https://meli.la/2JBKvA7",
-    "createdAt": "2026-10-27T19:37:00-03:00"
+    "createdAt": "2026-10-27T19:37:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb68212479",
     "name": "Celular Samsung Galaxy A57 5G 256GB, 8GB RAM, Recursos AI - Cinza",
     "category": "Celulares",
     "store": "Mercado Livre",
-    "price": 2262.73,
-    "oldPrice": 4299,
+    "price": 2499.30,
+    "oldPrice": 4299.00,
     "image": "https://http2.mlstatic.com/D_NQ_NP_800527-MLA114603389639_072026-O.webp",
     "link": "https://meli.la/2gbeWcQ",
-    "createdAt": "2026-10-27T19:38:00-03:00"
-  },
-  {
-    "id": "mercadolivre-mlb75703283",
-    "name": "Smartwatch Samsung Galaxy Watch Ultra 2 47mm LTE - Titânio Preto",
-    "category": "Smartwatch",
-    "store": "Mercado Livre",
-    "price": 3199.99,
-    "oldPrice": 5999,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_876483-MLA113741239742_072026-O.webp",
-    "link": "https://meli.la/1jXfZBX",
-    "createdAt": "2026-10-27T19:39:00-03:00"
+    "createdAt": "2026-10-27T19:38:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb2897257729",
     "name": "Blusas Camisa Feminina Proteção Uv Academia Treino Caminhada",
     "category": "Fitness",
     "store": "Mercado Livre",
-    "price": 35.05,
-    "oldPrice": 49.9,
+    "price": 31.99,
+    "oldPrice": 49.90,
     "image": "https://http2.mlstatic.com/D_NQ_NP_634342-MLB98393158897_112025-O-blusas-camisa-feminina-proteco-uv-academia-treino-caminhada.webp",
     "link": "https://meli.la/2Tbfh7G",
-    "createdAt": "2026-10-27T19:40:00-03:00"
+    "createdAt": "2026-10-27T19:40:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb23888631",
     "name": "Secador Taiff Tourmaline Íon 2100W – Alta Performance Preto",
     "category": "Beleza",
     "store": "Mercado Livre",
-    "price": 275.01,
-    "oldPrice": 459.9,
+    "price": 320.79,
+    "oldPrice": 629.00,
     "image": "https://http2.mlstatic.com/D_NQ_NP_899500-MLA100080591947_122025-O.webp",
     "link": "https://meli.la/1hZNp5o",
-    "createdAt": "2026-10-27T19:41:00-03:00"
+    "createdAt": "2026-10-27T19:41:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb4234504357",
     "name": "Short Gkd Com Bolsos Academia Feminino Zero Transparência",
     "category": "Fitness",
     "store": "Mercado Livre",
-    "price": 33.58,
+    "price": 31.49,
     "oldPrice": 49.99,
     "image": "https://http2.mlstatic.com/D_NQ_NP_746329-MLB95588336014_102025-O-short-gkd-com-bolsos-academia-feminino-zero-transparncia.webp",
     "link": "https://meli.la/2eidhc8",
-    "createdAt": "2026-10-27T19:42:00-03:00"
+    "createdAt": "2026-10-27T19:42:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb8736693",
     "name": "Chapinha Lizze Profissional 480 Extreme",
     "category": "Beleza",
     "store": "Mercado Livre",
-    "price": 364.99,
-    "oldPrice": 459,
+    "price": 379.05,
+    "oldPrice": 459.00,
     "image": "https://http2.mlstatic.com/D_NQ_NP_910411-MLA116496414555_082026-O.webp",
     "link": "https://meli.la/1aXrMu2",
-    "createdAt": "2026-10-27T19:43:00-03:00"
+    "createdAt": "2026-10-27T19:43:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb5858713872",
@@ -4411,51 +4396,44 @@
     "oldPrice": 255.71,
     "image": "https://http2.mlstatic.com/D_NQ_NP_719468-MLB98183029616_112025-O-bermuda-corrida-feminina-compresso-lupo-run-7-pockets-76235.webp",
     "link": "https://meli.la/1NWomTh",
-    "createdAt": "2026-10-27T19:44:00-03:00"
-  },
-  {
-    "id": "mercadolivre-mlb67638765",
-    "name": "Sebastian Professional Mascara Dark Oil 500ml",
-    "category": "Beleza",
-    "store": "Mercado Livre",
-    "price": 238,
-    "oldPrice": 364.9,
-    "image": "https://http2.mlstatic.com/D_NQ_NP_642684-MLA109235343968_042026-O.webp",
-    "link": "https://meli.la/1A2V1oS",
-    "createdAt": "2026-10-27T19:45:00-03:00"
+    "createdAt": "2026-10-27T19:44:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb3948479327",
     "name": "Calça Legging Lupo Max Feminina Academia Cintura Alta",
     "category": "Fitness",
     "store": "Mercado Livre",
-    "price": 144.3,
-    "oldPrice": 197,
+    "price": 155.63,
+    "oldPrice": 197.00,
     "image": "https://http2.mlstatic.com/D_NQ_NP_746919-MLB111371620555_052026-O-calca-legging-lupo-max-feminina-academia-cintura-alta.webp",
     "link": "https://meli.la/2kNesLy",
-    "createdAt": "2026-10-27T19:46:00-03:00"
+    "createdAt": "2026-10-27T19:46:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb62498423",
     "name": "Perfume Árabe Rayhaan Pacific Aura Eau De Parfum 100 Ml",
     "category": "Beleza",
     "store": "Mercado Livre",
-    "price": 192.62,
-    "oldPrice": 489.9,
+    "price": 229.00,
+    "oldPrice": 399.90,
     "image": "https://http2.mlstatic.com/D_NQ_NP_647450-MLA116516723502_092026-O.webp",
     "link": "https://meli.la/1YTUogj",
-    "createdAt": "2026-10-27T19:47:00-03:00"
+    "createdAt": "2026-10-27T19:47:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb44022021",
     "name": "Wella Professionals Oil Reflections - Shampoo 1000ml + Máscara 500ml Kit",
     "category": "Beleza",
     "store": "Mercado Livre",
-    "price": 331.11,
-    "oldPrice": 699.9,
+    "price": 349.51,
+    "oldPrice": 544.90,
     "image": "https://http2.mlstatic.com/D_NQ_NP_815770-MLA80743499878_112024-O.webp",
     "link": "https://meli.la/1S7Buh8",
-    "createdAt": "2026-10-27T19:48:00-03:00"
+    "createdAt": "2026-10-27T19:48:00-03:00",
+    "checkedAt": "2026-12-13T20:00:00-03:00"
   },
   {
     "id": "mercadolivre-mlb3781902941",
