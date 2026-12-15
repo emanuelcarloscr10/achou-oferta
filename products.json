@@ -7150,5 +7150,115 @@
     "image": "https://http2.mlstatic.com/D_NQ_NP_976988-MLA121224480752_122026-O.webp",
     "link": "https://meli.la/1Sa3asS",
     "createdAt": "2026-12-13T20:14:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb21883206",
+    "name": "EUCERIN Aquaphor Reparador Labial 10ml",
+    "category": "Beleza",
+    "store": "Mercado Livre",
+    "price": 36.75,
+    "oldPrice": 69.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_902044-MLA114008451857_072026-O.webp",
+    "link": "https://meli.la/279GyP9",
+    "createdAt": "2026-12-15T14:00:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb43280634",
+    "name": "EUCERIN Creme de Olhos Clareador de Olheiras 15ml Anti-Pigment Thiamidol",
+    "category": "Beleza",
+    "store": "Mercado Livre",
+    "price": 147.83,
+    "oldPrice": 279.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_659640-MLA112812834368_072026-O.webp",
+    "link": "https://meli.la/1dZRJF2",
+    "createdAt": "2026-12-15T14:01:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlbu3952048230",
+    "name": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres",
+    "category": "Casa e eletrodomésticos",
+    "store": "Mercado Livre",
+    "price": 65.9,
+    "oldPrice": 159.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_621576-MLB110337637876_052026-O-aparelho-de-jantar-30-pecas--pratos-copos-e-talheres.webp",
+    "link": "https://meli.la/1YL5Fa9",
+    "createdAt": "2026-12-15T14:02:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb41647823",
+    "name": "Cooktop De Indução 2 Bocas Preto Com Trava De Segurança Painel Touch Screen",
+    "category": "Casa e eletrodomésticos",
+    "store": "Mercado Livre",
+    "price": 339.4,
+    "oldPrice": 749.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_732648-MLA99478698780_112025-O.webp",
+    "link": "https://meli.la/1ues9HS",
+    "createdAt": "2026-12-15T14:03:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb27010607",
+    "name": "Multiprocessador Mondial MPN-01-B Preto 127V",
+    "category": "Casa e eletrodomésticos",
+    "store": "Mercado Livre",
+    "price": 230.72,
+    "oldPrice": 462.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_658732-MLA99506612662_112025-O.webp",
+    "link": "https://meli.la/2wYw3Lo",
+    "createdAt": "2026-12-15T14:04:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb69621282",
+    "name": "Coffret Armani Beauty My Way EDP Feminino 90ml Eau De Parfum",
+    "category": "Beleza",
+    "store": "Mercado Livre",
+    "price": 675.44,
+    "oldPrice": 1129,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_810255-MLA111637760423_052026-O.webp",
+    "link": "https://meli.la/1KZiHzN",
+    "createdAt": "2026-12-15T14:05:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb28717101",
+    "name": "Cama Elástica Pula Pula Infantil Trampolim 1,4 Metros Atentu",
+    "category": "Brinquedos",
+    "store": "Mercado Livre",
+    "price": 227.9,
+    "oldPrice": 659,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_917104-MLA96155675715_102025-O.webp",
+    "link": "https://meli.la/1ev2KSN",
+    "createdAt": "2026-12-15T14:06:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb59251129",
+    "name": "Aparador e Barbeador Elétrico All-in-One Série 3000 8 em 1 MG3917/15",
+    "category": "Beleza",
+    "store": "Mercado Livre",
+    "price": 119.9,
+    "oldPrice": 257.38,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_993893-MLA123822942053_122026-O.webp",
+    "link": "https://meli.la/2EBdtY3",
+    "createdAt": "2026-12-15T14:07:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb19628776",
+    "name": "Lava-Louças Brastemp 8 Serviços Inox - BLF08BS",
+    "category": "Casa e eletrodomésticos",
+    "store": "Mercado Livre",
+    "price": 1664.61,
+    "oldPrice": 3500,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_820519-MLA99529786356_122025-O.webp",
+    "link": "https://meli.la/1VgRmSF",
+    "createdAt": "2026-12-15T14:08:00-03:00"
+  },
+  {
+    "id": "mercadolivre-mlb17006479",
+    "name": "Liquidificador Turbo Mondial 1100W L-1100 BI",
+    "category": "Casa e eletrodomésticos",
+    "store": "Mercado Livre",
+    "price": 127.28,
+    "oldPrice": 266.9,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_850185-MLA99906426377_112025-O.webp",
+    "link": "https://meli.la/28YzFSt",
+    "createdAt": "2026-12-15T14:09:00-03:00"
   }
 ]
