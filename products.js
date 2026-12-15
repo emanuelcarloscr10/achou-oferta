@@ -5796,56 +5796,60 @@ window.ACHOU_PRODUCTS = [
     name: "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
     category: "Fitness",
     store: "Mercado Livre",
-    price: 38.24,
+    price: 43.9,
     oldPrice: 149.98,
     image: "https://http2.mlstatic.com/D_NQ_NP_943209-MLB95115260847_102025-O-top-lupo-loba-fitness-confortavel-otima-sustentaco-academia.webp",
     emoji: "🏋️",
     link: "https://meli.la/2wTmcKg",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-27T19:49:00-03:00"
+    createdAt: "2026-10-27T19:49:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlbu3372389645",
     name: "Vetra Relógio Masculino A Prova D'água Aço Azul B503",
     category: "Acessórios",
     store: "Mercado Livre",
-    price: 70.30,
+    price: 78.8,
     oldPrice: 238.50,
     image: "https://http2.mlstatic.com/D_NQ_NP_602581-MLB109336211745_032026-O-vetra-relogio-masculino-relogio-a-prova-dagua-aco-azul-b503.webp",
     emoji: "👜",
     link: "https://meli.la/32V8AeT",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:00:00-03:00"
+    createdAt: "2026-10-29T15:00:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlb4392538214",
     name: "Calça Jeans Masculina Tradicional Corte Reto",
     category: "Moda",
     store: "Mercado Livre",
-    price: 62.99,
+    price: 56.99,
     oldPrice: 99.92,
     image: "https://http2.mlstatic.com/D_NQ_NP_996599-MLB88495135003_072025-O-calca-jeans-masculina-tradicional-corte-reto.webp",
     emoji: "👗",
     link: "https://meli.la/1zAvzEg",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:01:00-03:00"
+    createdAt: "2026-10-29T15:01:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlbu3281311677",
     name: "Olevs Relógio Masculino Original Couro Quartzo Luminoso 9919",
     category: "Acessórios",
     store: "Mercado Livre",
-    price: 201.63,
+    price: 216,
     oldPrice: 311.50,
     image: "https://http2.mlstatic.com/D_NQ_NP_824231-MLB111103592209_052026-O-olevs-relogio-masculino-original-couro-quartzo-luminoso-9919.webp",
     emoji: "👜",
     link: "https://meli.la/2y4WbrU",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:02:00-03:00"
+    createdAt: "2026-10-29T15:02:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "shopee-kit-bolsas-sacola-london-carteira-meia-lua",
@@ -5859,35 +5863,23 @@ window.ACHOU_PRODUCTS = [
     link: "https://s.shopee.com.br/6fiRekVRCS",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:03:00-03:00"
+    createdAt: "2026-10-29T15:03:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlb3792649671",
     name: "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
     category: "Moda",
     store: "Mercado Livre",
-    price: 38.28,
+    price: 41.79,
     oldPrice: 73.90,
     image: "https://http2.mlstatic.com/D_NQ_NP_750390-MLB87894346877_072025-O-calca-alfaiataria-feminina-wide-leg-social-cintura-alta.webp",
     emoji: "👗",
     link: "https://meli.la/1on7pgB",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:04:00-03:00"
-  },
-  {
-    id: "mercadolivre-mlbu2929751623",
-    name: "Mala Grande ABS 4 Rodas Detroit Preta II",
-    category: "Acessórios",
-    store: "Mercado Livre",
-    price: 356.96,
-    oldPrice: 779.90,
-    image: "https://http2.mlstatic.com/D_NQ_NP_656564-MLB81814304233_012025-O-mala-grande-abs-4-rodas-detroit-preta-ii-0018594454005.webp",
-    emoji: "👜",
-    link: "https://meli.la/2nuoTPB",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-29T15:05:00-03:00"
+    createdAt: "2026-10-29T15:04:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "shopee-vestido-longo-canelado-ribana-premium-fenda",
@@ -5901,49 +5893,38 @@ window.ACHOU_PRODUCTS = [
     link: "https://s.shopee.com.br/6VP1SRW4XP",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:06:00-03:00"
+    createdAt: "2026-10-29T15:06:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlb26314053",
     name: "Relógio Casio Masculino Standard W-218H-1BVDF",
     category: "Acessórios",
     store: "Mercado Livre",
-    price: 165.01,
+    price: 179.07,
     oldPrice: 215.75,
     image: "https://http2.mlstatic.com/D_NQ_NP_917761-MLA108915563362_032026-O.webp",
     emoji: "👜",
     link: "https://meli.la/1buTaL7",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:07:00-03:00"
-  },
-  {
-    id: "shopee-kit-2-bolsa-feminina-transversal-carteira",
-    name: "Kit 2 Bolsa Feminina Transversal De Ombro + Carteira",
-    category: "Acessórios",
-    store: "Shopee",
-    price: 79.89,
-    oldPrice: 149.99,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-820mg-mt48jej5xtdx9d",
-    emoji: "👜",
-    link: "https://s.shopee.com.br/6AmB3pXLDJ",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-29T15:08:00-03:00"
+    createdAt: "2026-10-29T15:07:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlb1230533155",
     name: "Kit 10 Pares Meia Lupo Original Masculina Cano Médio Algodão",
     category: "Moda",
     store: "Mercado Livre",
-    price: 80.90,
+    price: 104.99,
     oldPrice: 179.22,
     image: "https://http2.mlstatic.com/D_NQ_NP_852130-MLB72535399953_102023-O-kit-10-pares-meia-lupo-original-masculina-cano-medio-algodo.webp",
     emoji: "👗",
     link: "https://meli.la/1xLPcwM",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:09:00-03:00"
+    createdAt: "2026-10-29T15:09:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "shopee-vestido-longo-elegante-costas-nuas-fenda",
@@ -5964,28 +5945,15 @@ window.ACHOU_PRODUCTS = [
     name: "Mochila Impermeável Reforçada 30-42L para Notebook e Viagem Preta",
     category: "Acessórios",
     store: "Mercado Livre",
-    price: 64.39,
+    price: 65.6,
     oldPrice: 216.00,
     image: "https://http2.mlstatic.com/D_NQ_NP_718229-MLA113595305320_072026-O.webp",
     emoji: "👜",
     link: "https://meli.la/1Y7VXEz",
     featured: false,
     isDemo: false,
-    createdAt: "2026-10-29T15:11:00-03:00"
-  },
-  {
-    id: "shopee-bolsa-feminina-modelo-019-antifurto",
-    name: "Bolsa Feminina Modelo 019 à Prova d’Água e Antifurto",
-    category: "Acessórios",
-    store: "Shopee",
-    price: 52.90,
-    oldPrice: 99.00,
-    image: "https://down-br.img.susercontent.com/file/br-11134207-7r98o-m8gr0nss49ox31",
-    emoji: "👜",
-    link: "https://s.shopee.com.br/60SkrWXyYG",
-    featured: false,
-    isDemo: false,
-    createdAt: "2026-10-29T15:12:00-03:00"
+    createdAt: "2026-10-29T15:11:00-03:00",
+    checkedAt: "2026-12-15T13:35:00-03:00"
   },
   {
     id: "mercadolivre-mlb1871146249",
